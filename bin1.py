@@ -1,0 +1,14 @@
+x=0b1000001
+print(x)
+x=65
+y=bin(x)
+print(y)
+x1=0o123
+print(x1)
+y1=83
+z1=oct(y1)
+print(z1)
+x2=0xab
+print(x2)
+x2=171
+print(hex(x2))
